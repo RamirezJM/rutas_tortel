@@ -1,6 +1,7 @@
 const hitosImg = '/images/rutas/historica/hitos/';
 const thumbnailsImg = '/images/rutas/historica/thumbnails/';
 const iconosImg = '/images/rutas/historica/iconos/';
+const galeriaImg = '/images/rutas/historica/galeria/'
 
 export default {
 
@@ -56,9 +57,21 @@ export default {
   },
   imagen_portada: '/images/rutas/historica/historicas-card.webp',
   galeria: [
-    '/images/rutas/historica/galeria/1-comite-electrico.webp',
-    '/images/rutas/historica/galeria/2-lancha-padre-ronchi.webp',
-    '/images/rutas/historica/galeria/3-plaza-armas.webp'
+    {
+      'sm': `${galeriaImg}1h-sm.webp`,
+      'md': `${galeriaImg}1h-md.webp`,
+      'lg': `${galeriaImg}1h-lg.webp`
+    },
+    {
+      'sm': `${galeriaImg}2h-sm.webp`,
+      'md': `${galeriaImg}2h-md.webp`,
+      'lg': `${galeriaImg}2h-lg.webp`
+    },
+    {
+      'sm': `${galeriaImg}3h-sm.webp`,
+      'md': `${galeriaImg}3h-md.webp`,
+      'lg': `${galeriaImg}3h-lg.webp`
+    }
   ],
   color: '#F2DC57',
   modalidad: 'Autoguiada, peatonal',

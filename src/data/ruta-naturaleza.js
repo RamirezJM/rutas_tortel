@@ -1,6 +1,7 @@
 const hitosImg = '/images/rutas/naturaleza/hitos/';
 const thumbnailsImg = '/images/rutas/naturaleza/thumbnails/';
 const iconosImg = '/images/rutas/naturaleza/iconos/';
+const galeriaImg = '/images/rutas/naturaleza/galeria/'
 
 export default {
 
@@ -57,9 +58,21 @@ export default {
 
   imagen_portada: '/images/rutas/naturaleza/naturaleza-card.webp',
   galeria: [
-    '/images/rutas/naturaleza/galeria/1-escalera-mirador.webp',
-    '/images/rutas/naturaleza/galeria/2-biblioteca.webp',
-    '/images/rutas/naturaleza/galeria/3-playa.webp'
+    {
+      'sm': `${galeriaImg}1n-sm.webp`,
+      'md': `${galeriaImg}1n-md.webp`,
+      'lg': `${galeriaImg}1n-lg.webp`
+    },
+    {
+      'sm': `${galeriaImg}2n-sm.webp`,
+      'md': `${galeriaImg}2n-md.webp`,
+      'lg': `${galeriaImg}2n-lg.webp`
+    },
+    {
+      'sm': `${galeriaImg}3n-sm.webp`,
+      'md': `${galeriaImg}3n-md.webp`,
+      'lg': `${galeriaImg}3n-lg.webp`
+    }
   ],
   color: '#EE779C',
   modalidad: 'Autoguiada, peatonal',

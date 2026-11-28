@@ -1,6 +1,7 @@
 const hitosImg = '/images/rutas/maritima/hitos/';
 const thumbnailsImg = '/images/rutas/maritima/thumbnails/';
 const iconosImg = '/images/rutas/maritima/iconos/';
+const galeriaImg = '/images/rutas/maritima/galeria/'
 
 export default {
 
@@ -57,9 +58,21 @@ export default {
   },
   imagen_portada: '/images/rutas/maritima/maritima-card.webp',
   galeria: [
-    '/images/rutas/maritima/galeria/1-sector-base.webp',
-    '/images/rutas/maritima/galeria/2-pasarelas.webp',
-    '/images/rutas/maritima/galeria/3-rio-baker.webp'
+    {
+      'sm': `${galeriaImg}1m-sm.webp`,
+      'md': `${galeriaImg}1m-md.webp`,
+      'lg': `${galeriaImg}1m-lg.webp`
+    },
+    {
+      'sm': `${galeriaImg}2m-sm.webp`,
+      'md': `${galeriaImg}2m-md.webp`,
+      'lg': `${galeriaImg}2m-lg.webp`
+    },
+    {
+      'sm': `${galeriaImg}3m-sm.webp`,
+      'md': `${galeriaImg}3m-md.webp`,
+      'lg': `${galeriaImg}3m-lg.webp`
+    }
   ],
   color: '#ED7133',
   modalidad: 'Guiada, en embarcación',
