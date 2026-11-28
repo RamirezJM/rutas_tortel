@@ -37,10 +37,16 @@ const ruta = computed(() => getRutaById(route.params.rutaId))
 
       <Carousel :value="ruta.galeria" :num-visible="1" :num-scroll="1" circular :autoplay-interval="6000"
         :show-navigators="false" :show-indicators="false">
-        <template #item="{ data }">
-          <img :src="data" :alt="ruta.nombre" width="1500" height="1000"
+        <template #item="{ data, index }">
+          <!--  <img :src="data" :alt="ruta.nombre" width="1500" height="1000"
             :loading="ruta.galeria.indexOf(data) === 0 ? 'eager' : 'lazy'"
-            :fetchpriority="ruta.galeria.indexOf(data) === 0 ? 'high' : 'auto'" class="w-full h-screen object-cover" />
+            :fetchpriority="ruta.galeria.indexOf(data) === 0 ? 'high' : 'auto'" class="w-full h-screen object-cover" /> -->
+          <picture>
+            <source media="(max-width: 768px)" :srcset="data.sm" type="image/webp">
+            <source media="(max-width: 1200px)" :srcset="data.md" type="image/webp">
+            <img :src="data.lg" :alt="ruta.nombre" width="1600" height="900" :loading="index === 0 ? 'eager' : 'lazy'"
+              :fetchpriority="index === 0 ? 'high' : 'auto'" class="w-full h-screen object-cover" />
+          </picture>
         </template>
       </Carousel>
 
