@@ -33,9 +33,10 @@ import Logo from '@/assets/images/logo-light.png'
         class="absolute inset-0 w-full h-full object-cover object-center -z-10 hidden md:block" /> -->
 
       <picture>
-        <source media="(max-width:600px)" :srcset="HeroSm">
-        <source media="(max-width:900px)" :srcset="HeroMd">
-        <img :src="HeroLg" alt="" class="absolute w-full h-full object-cover object-bottom -z-10">
+        <source media="(max-width:768px)" :srcset="HeroSm">
+        <source media="(max-width:1200px)" :srcset="HeroMd">
+        <img :src="HeroLg" alt="" class="absolute w-full h-full object-cover object-bottom -z-10" width="1600"
+          height="900">
       </picture>
 
       <!-- <div class="bg-primary mix-blend-multiply absolute inset-0"></div> -->
