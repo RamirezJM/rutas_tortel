@@ -68,7 +68,7 @@ const ruta = computed(() => getRutaById(route.params.rutaId))
       <template v-if="ruta">
         <h2 class="font-display text-3xl font-semibold text-center relative">
           {{ ruta.nombre }}
-          <div class="w-40 lg:w-50 h-8 absolute -mt-5 translate-x-30 -z-1 opacity-50"
+          <div class="w-30 lg:w-50 h-8 absolute -mt-5 translate-x-30 -z-1 opacity-50"
             :style="{ backgroundColor: ruta.color }">
           </div>
         </h2>
